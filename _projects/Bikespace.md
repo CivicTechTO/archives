@@ -67,6 +67,8 @@ Two significant challenges with BikeSpace today are keeping an all-volunteer tea
 
 The project uses various City of Toronto open data on bicycle parking locations to help in reporting damaged parking to the City as well as on an easy-to-use map on its homepage. Other open data on the City’s safe cycling network and apartment buildings helps to provide useful context for BikeSpace research work.
 
+The [BikeSpace data pipeline](https://github.com/bikespace/parking-map-data/tree/main/src/bikespace_data/bicycle_parking) reads the City's [Street Furniture – Bicycle Parking dataset](https://open.toronto.ca/dataset/street-furniture-bicycle-parking/) alongside other sources. Its converter for this dataset uses `ID` for the City asset reference. When comparing downloads from different dates, use that field to match assets before comparing status. An [independent comparison of two City snapshots](https://spreadsheettoapp.ai/case-studies/toronto-bike-parking-status#verify-asset-id-joins) includes the key columns and a replay script. Joining on `_id` matched all 17,137 rows in both files, but paired 16,944 records with a different asset ID.
+
 Since its inception, there have been over 1,000 bicycle parking issues reported using the BikeSpace app, and the project has brought greater attention to the issue of bicycle parking through community outreach and media coverage. It has also provided an invaluable opportunity for many volunteers with technical, civic engagement, user design, and advocacy skills to work together and contribute something back to people in Toronto.
 
 ## Project Impact
